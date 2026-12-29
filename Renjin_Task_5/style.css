@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  /* overflow: hidden; */
+}
+nav {
+  height: 12vh;
+  width: 100%;
+  padding: 0 2rem;
+  align-items: center;
+}
+.logo {
+  display: inline-block;
+  vertical-align: middle;
+}
+.logo img {
+  vertical-align: middle;
+  object-fit: contain;
+  width: 16rem;
+  height: 10rem;
+}
+
+nav ul {
+  display: inline-block;
+  width: 55%;
+  text-align: center;
+  vertical-align: middle;
+}
+nav li {
+  display: inline;
+  text-align: center;
+}
+nav a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  padding: 0.8rem;
+  color: grey;
+}
+
+nav a:hover {
+  color: black;
+  font-size: 1.5rem;
+}
+
+.user {
+  display: inline-block;
+  width: 20%;
+  text-align: right;
+  vertical-align: middle;
+}
+.btn1 {
+  background-color: rgb(186, 222, 245);
+  color: rgb(3, 151, 243);
+  border: none;
+  padding: 1rem 1.2rem;
+  border-radius: 0.8rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn1:hover {
+  font-size: 1.1rem;
+}
+.hero {
+  position: relative;
+  top: 5rem;
+  width: 100%;
+  height: 80vh;
+  /* border: 1px solid black; */
+}
+.leftContainer {
+  position: relative;
+  display: inline-block;
+  width: 40%;
+  vertical-align: middle;
+  margin-left: 7rem;
+  margin-right: 0;
+}
+.leftContainer h1 {
+  font-size: 2.5rem;
+  color: rgb(39, 39, 39);
+  margin-bottom: 1rem;
+}
+.leftContainer span {
+  display: block;
+}
+.s2 {
+  color: rgb(0, 187, 255);
+}
+
+.leftContainer p {
+  font-size: 0.8rem;
+  line-height: 1rem;
+  text-align: justify;
+  color: grey;
+  margin-bottom: 2rem;
+  width: 60%;
+}
+.btn2 {
+  background-color: rgb(0, 208, 255);
+  padding: 1rem;
+  width: 35%;
+  border-radius: 1rem;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.btn2:hover {
+  font-size: 1.1rem;
+}
+
+.rightContainer {
+  position: relative;
+  display: inline-block;
+  width: 45%;
+  vertical-align: middle;
+  margin-left: 0;
+}
+.rightContainer img {
+  display: inline-block;
+  width: 95%;
+  height: auto;
+  object-fit: contain;
+}
